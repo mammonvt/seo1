@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gemini SEO Content Hub</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+      .prose h1, .prose h2, .prose h3, .prose h4, .prose h5, .prose h6 {
+        margin-top: 1.25em;
+        margin-bottom: 0.6em;
+        font-weight: 600;
+        line-height: 1.3;
+      }
+      .prose h1 { font-size: 2em; }
+      .prose h2 { font-size: 1.5em; }
+      .prose h3 { font-size: 1.25em; }
+      .prose p { margin-bottom: 1.25em; line-height: 1.7; }
+      .prose ul, .prose ol { margin-bottom: 1.25em; padding-left: 1.75em; }
+      .prose ul { list-style-type: disc; }
+      .prose ol { list-style-type: decimal; }
+      .prose li { margin-bottom: 0.5em; }
+      .prose li > p { margin-bottom: 0.5em; }
+      .prose strong { font-weight: 600; }
+      .prose em { font-style: italic; }
+      .prose code { 
+        background-color: #F3F4F6; /* gray-100 */
+        padding: 0.2em 0.4em; 
+        font-size: 85%; 
+        border-radius: 0.25rem; 
+        font-family: monospace;
+      }
+      .prose hr { margin: 2em auto; border-top: 1px solid #E5E7EB; /* gray-200 */ }
+      .prose > :first-child { margin-top: 0; }
+      .prose > :last-child { margin-bottom: 0; }
+      
+      /* Subtle animations */
+      .transition-all {
+        transition-property: all;
+        transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+        transition-duration: 200ms;
+      }
+    </style>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+            colors: {
+              slate: {
+                50: '#f8fafc',
+                100: '#f1f5f9',
+                200: '#e2e8f0',
+                300: '#cbd5e1',
+                400: '#94a3b8',
+                500: '#64748b',
+                600: '#475569',
+                700: '#334155',
+                800: '#1e293b',
+                900: '#0f172a',
+              },
+              primary: {
+                DEFAULT: '#3B82F6',
+                '50': '#EFF6FF',
+                '100': '#DBEAFE',
+                '200': '#BFDBFE',
+                '300': '#93C5FD',
+                '400': '#60A5FA',
+                '500': '#3B82F6',
+                '600': '#2563EB',
+                '700': '#1D4ED8',
+                '800': '#1E40AF',
+                '900': '#1E3A8A',
+                '950': '#172554',
+              },
+              warning: {
+                DEFAULT: '#F59E0B',
+                '500': '#F59E0B',
+              },
+              error: {
+                DEFAULT: '#EF4444',
+                '500': '#EF4444'
+              }
+            }
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.24.0",
+    "recharts": "https://aistudiocdn.com/recharts@^3.2.1"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-slate-50 text-slate-800">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
